@@ -1,0 +1,20 @@
+max-visible=1
+anchor=top-right
+font=FiraCode Nerd Font 12
+
+actions=1
+icons=1
+markup=1
+
+padding=2
+
+background-color=#282828
+progress-color=#282828
+text-color=#ebdbb2
+
+border-color=#a89984
+border-size=2
+border-radius=0
+
+default-timeout=4000
+
